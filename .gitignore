@@ -1,0 +1,9 @@
+/target
+
+# Agent/tooling state: contains session history, which can include pasted credentials.
+/.claude/
+/.claude-flow/
+/.swarm/
+
+.env
+*.log
